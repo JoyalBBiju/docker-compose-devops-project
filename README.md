@@ -10,5 +10,3 @@ This project demonstrates a basic DevOps workflow using Docker and Docker Compos
 - Deployed on AWS EC2 using SSH
 - Linux-based environment
 
-## 🧱 Project Structure
-
